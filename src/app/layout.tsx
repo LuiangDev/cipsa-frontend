@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CIPSA - Plataforma de Soluciones Innovadoras",
+  title: "AESI - Las herramientas que tu negocio necesita para crecer",
   description:
-    "Tu plataforma de confianza para soluciones innovadoras y servicios de calidad",
+    "Accede a un catálogo diseñado para todas y todos, con máquinas, materiales y herramientas que impulsan tu producción sin límites",
 };
 
 export default function RootLayout({
